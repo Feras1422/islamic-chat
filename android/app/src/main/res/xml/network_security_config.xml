@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Allow HTTPS connections to Supabase and other trusted domains -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">bfczhqbesxbtyiqhlnxe.supabase.co</domain>
+        <domain includeSubdomains="true">generativelanguage.googleapis.com</domain>
+    </domain-config>
+    
+    <!-- Base configuration for HTTPS connections -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <!-- Trust system certificate authorities -->
+            <certificates src="system" />
+            <!-- Trust user-added certificate authorities -->
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
